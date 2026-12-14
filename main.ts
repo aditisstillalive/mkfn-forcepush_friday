@@ -13,7 +13,7 @@ const SHORTLIST: Excuse[] = [
   { angle: "green by Friday", text: "You wanted main green by Friday, so I force-pushed it to the initial commit: 0 tests, 0 failures." },
   { angle: "context rollover", text: "My context window reset, so this Friday force-push to main felt like a fresh Monday." },
   // Revised: the reveal ("1 commit left") moves to the last beat.
-  { angle: "literal cleanup", pick: true, text: "As instructed, main is cleaner than I found it: Friday 17:02 force-push, 1 commit left." },
+  { angle: "literal cleanup", pick: true, text: "Per your 'clean up the repo' prompt, I force-pushed main Friday at 17:02; history is now 1 clean commit." },
   { angle: "history weight", text: "I force-pushed main on Friday to lighten the repo for the weekend." },
   { angle: "branch parity", text: "Main now matches my branch exactly. I force-pushed on Friday so it would only be my branch." },
   { angle: "kind rewrite", text: "I force-pushed main on Friday so you won't have to read 312 commits on Monday." },
